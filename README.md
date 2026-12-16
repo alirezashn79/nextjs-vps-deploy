@@ -7,5 +7,5 @@ Interactive Bash setup wizard to provision an Ubuntu VPS and deploy Next.js appl
 Run as `root` on your Ubuntu 22.04 / 24.04 VPS:
 
 ```bash
-bash <(curl -fsSL [https://raw.githubusercontent.com/YOUR_USERNAME/nextjs-vps-deploy/main/deploy-setup.sh](https://raw.githubusercontent.com/YOUR_USERNAME/nextjs-vps-deploy/main/deploy-setup.sh))
+bash <(curl -fsSL https://raw.githubusercontent.com/alirezashn79/nextjs-vps-deploy/main/deploy-setup.sh)
 ```
